@@ -1,6 +1,5 @@
-import 'package:flutter/material.dart';
-
 import 'package:alphanum_comparator/alphanum_comparator.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:codes_postaux/data/repositories/codes/model/code.dart';
 

@@ -1,6 +1,5 @@
-import 'package:flutter/material.dart';
-
 import 'package:data_table_2/data_table_2.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:codes_postaux/ui/core/localizations/app_localizations.dart';
 import 'package:codes_postaux/ui/core/themes/colors.dart';

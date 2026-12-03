@@ -3,10 +3,10 @@ description: "Recherche inversée de code postal"
 
 publish_to: 'none'
 
-version: 2.2.0+4
+version: 2.3.0
 
 environment:
-  sdk: ^3.10.0
+  sdk: ^3.14.0
 
 dependencies:
   flutter:
@@ -16,17 +16,17 @@ dependencies:
   intl: any
 
   alphanum_comparator: ^2.0.3
-  data_table_2: ^2.7.1
-  flutter_native_splash: ^2.4.7
+  data_table_2: ^3.0.0
+  flutter_native_splash: ^2.4.8
   http: ^1.6.0
   provider: ^6.1.5+1
-  url_launcher: ^6.3.2
+  url_launcher: ^6.3.3
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
 
-  flutter_lints: ^3.0.0
+  flutter_lints: ^6.0.0
 
 flutter:
   generate: true

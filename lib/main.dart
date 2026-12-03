@@ -1,7 +1,5 @@
-import 'package:flutter/material.dart';
-
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import 'package:codes_postaux/data/repositories/codes/codes_repository.dart';
@@ -39,10 +37,9 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) => MaterialApp(
     home: Home(viewModel: .new()),
-    localizationsDelegates: const [
+    localizationsDelegates: [
       AppLocalizations.delegate,
-      GlobalMaterialLocalizations.delegate,
-      GlobalWidgetsLocalizations.delegate,
+      ...GlobalMaterialLocalizations.delegates
     ],
     supportedLocales: AppLocalizations.supportedLocales,
     theme: AppTheme.lightTheme,
